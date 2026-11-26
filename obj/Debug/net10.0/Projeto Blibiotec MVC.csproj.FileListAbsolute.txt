@@ -235,3 +235,4 @@ C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\refint\Proj
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\Projeto Blibiotec MVC.pdb
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\Projeto Blibiotec MVC.genruntimeconfig.cache
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\ref\Projeto Blibiotec MVC.dll
+C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\Projeto Blibiotec MVC.sourcelink.json

@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Projeto_Blibiotec_MVC.Models;
 
@@ -6,12 +7,8 @@ namespace Projeto_Blibiotec_MVC.Controllers;
 
 public class HomeController : Controller
 {
+    [Authorize]
     public IActionResult Index()
-    {
-        return View();
-    }
-
-    public IActionResult Privacy()
     {
         return View();
     }

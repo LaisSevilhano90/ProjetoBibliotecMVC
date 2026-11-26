@@ -51,7 +51,7 @@ var app = builder.Build();
 
 //     // Busca os usuários que ainda possuem a senha de teste em texto puro.
 //     var usuarios = contexto.Usuario
-//         .Where(u => u.Senha == "123456")
+//         .Where(u => u.Senha == "admin123")
 //         .ToList();
 
 //     foreach (var usuario in usuarios)
