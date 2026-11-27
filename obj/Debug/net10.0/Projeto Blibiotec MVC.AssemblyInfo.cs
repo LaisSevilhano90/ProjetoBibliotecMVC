@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Projeto Blibiotec MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6048eb63c317504afcf008b57ee04eb17afb96c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3ef6fe50570e7c0fac726ef0014f0da59407362")]
 [assembly: System.Reflection.AssemblyProductAttribute("Projeto Blibiotec MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Projeto Blibiotec MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

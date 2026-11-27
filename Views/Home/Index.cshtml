@@ -11,3 +11,7 @@ else if (User.IsInRole("Aluno"))
 {
      <p>Você está autenticado como Aluno.</p>
 }
+
+<form asp-controller="Login" asp-action="Logout" method="post">
+    <button type="submit">Sair</button>
+</form>

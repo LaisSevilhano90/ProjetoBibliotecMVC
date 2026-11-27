@@ -124,7 +124,23 @@ namespace Projeto_Blibiotec_MVC.Controllers
              );
 
              return RedirectToAction("Index", "Home");
-
         }
+             [HttpPost]
+             public async Task <IActionResult> Logout()
+            {
+                // remove os cookies de autenticação
+                await HttpContext.SignOutAsync(
+                    CookieAuthenticationDefaults.AuthenticationScheme
+                );
+
+                // redireciona o usuario para a tela de login
+                return RedirectToAction("Index", "Login");
+            }
+
+            [HttpGet]
+            public IActionResult AcessoNegado()
+            {
+                return View();
+            }
     }
 }
