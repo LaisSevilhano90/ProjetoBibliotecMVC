@@ -200,7 +200,6 @@ C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\rjimswa.dsw
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\scopedcss\bundle\Projeto Blibiotec MVC.styles.css
-C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\bhlmrtv8m4-{0}-0asbakctu1-0asbakctu1.gz
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\fj1qvmy57f-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\uxjlrj9cjg-{0}-9bgtxo6ixt-9bgtxo6ixt.gz
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\0kpaz2pm12-{0}-uz60jxd1fp-uz60jxd1fp.gz
@@ -237,4 +236,8 @@ C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\ref\Projeto
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\Projeto Blibiotec MVC.sourcelink.json
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\bin\Debug\net10.0\DotNetEnv.dll
 C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\bin\Debug\net10.0\Superpower.dll
-C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\09pd5611j3-{0}-wl4vb331ho-wl4vb331ho.gz
+C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\bhlmrtv8m4-{0}-f601x6biu6-f601x6biu6.gz
+C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\8cno6zr8ol-{0}-pduaxw858d-pduaxw858d.gz
+C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\09pd5611j3-{0}-zlm52q0amp-zlm52q0amp.gz
+C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\2whgmxc00t-{0}-xsujtiosw1-xsujtiosw1.gz
+C:\Users\56132300805\Desktop\Projeto Blibiotec MVC\obj\Debug\net10.0\compressed\q4wk69vkw3-{0}-j7hahvgyzd-j7hahvgyzd.gz

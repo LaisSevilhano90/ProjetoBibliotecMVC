@@ -2,6 +2,8 @@
     ViewData["Title"] = "Home Page";
 }
 
+<a asp-action ="../Livro/ListagemAdiministrador">Listagem de Livros</a>
+
 <h1>Bem vindo(a), @User.Identity.Name!</h1>
 @if(User.IsInRole("Administrador"))
 {
@@ -15,3 +17,4 @@ else if (User.IsInRole("Aluno"))
 <form asp-controller="Login" asp-action="Logout" method="post">
     <button type="submit">Sair</button>
 </form>
+
